@@ -34,6 +34,9 @@ AI-assisted application helping organizations accelerate SAP BTP and cloud trans
 
 Enterprise architecture proposal demonstrating Azure IoT, SAP S/4HANA, AI, and event-driven automation.
 
+🔗 **Repository:** [event-driven-predictive-maintenance-platform](https://github.com/mellp26/event-driven-predictive-maintenance-platform)
+
+
 ### 🌍 Phone2Planet
 
 Sustainability-focused mobile application promoting environmental awareness.
